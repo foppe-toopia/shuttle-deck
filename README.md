@@ -6,7 +6,7 @@ Shuttle Deck was called Tune Looper up to version 3.3. This page holds only the 
 
 ## Download
 
-**[Download Shuttle Deck 3.4](https://github.com/foppe-toopia/tune-looper/raw/main/downloads/Shuttle-Deck-3.4.zip)**
+**[Download Shuttle Deck 3.4](https://github.com/foppe-toopia/shuttle-deck/raw/main/downloads/Shuttle-Deck-3.4.zip)**
 
 Unzip it, move Shuttle Deck to your Applications folder and open it. New versions are offered in the app itself.
 
