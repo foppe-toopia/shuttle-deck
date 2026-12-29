@@ -4,6 +4,12 @@ A Mac app for working out music by ear: loop a passage, slow it down without cha
 
 This page holds only the downloads and the update list, not the source code of the app.
 
+## Download
+
+**[Download Tune Looper 3.3](https://github.com/foppe-toopia/tune-looper/raw/main/downloads/Tune-Looper-3.3.zip)**
+
+Unzip it, move Tune Looper to your Applications folder and open it. New versions are offered in the app itself.
+
 ## Requirements
 
 - A Mac with Apple silicon (M1 or later)
