@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>Shuttle Deck</title>
-<item><title>3.4</title><pubDate>Tue, 29 Dec 2026 22:27:23 +0000</pubDate>
-<sparkle:version>31</sparkle:version><sparkle:shortVersionString>3.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<enclosure url="https://raw.githubusercontent.com/foppe-toopia/shuttle-deck/main/downloads/Shuttle-Deck-3.4.zip" type="application/octet-stream" length="5213290" sparkle:edSignature="a0dPXtYPOYKXeFRzx7NJ/TShrO9SlhP7oU9GSvMEtYs7MFCqP9nWTwD85Djvo0osOIw7F+v72uaYO082Ua4lDA=="/></item>
+<item><title>3.5</title><pubDate>Fri, 01 Jan 2027 15:29:25 +0000</pubDate>
+<sparkle:version>32</sparkle:version><sparkle:shortVersionString>3.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<enclosure url="https://raw.githubusercontent.com/foppe-toopia/shuttle-deck/main/downloads/Shuttle-Deck-3.5.zip" type="application/octet-stream" length="5216018" sparkle:edSignature="eN8/HpSlVeZ9DLzLix2+6GUN5joSOcEmaNGenlSduF6O0Gy6FvugDor7h9x7d4Cn07vd58eGiExchXIGX15lCg=="/></item>
 </channel></rss>
